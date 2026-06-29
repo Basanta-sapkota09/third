@@ -8,6 +8,6 @@ function contact(){
 
 alert("Thank you for contacting ALL IN ONE.");
 add hellokw
-
+nm 
 
 }
